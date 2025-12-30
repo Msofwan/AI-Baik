@@ -2,6 +2,16 @@
 
 All notable changes to AI Baik will be documented in this file.
 
+## [1.1.0] - 2025-12-30
+
+### ✨ New Features
+
+- **Share Photo** - Share described photos directly to other apps (Instagram, WhatsApp, etc.)
+  - Share button appears after image description is ready
+
+
+---
+
 ## [1.0.0] - 2025-12-30
 
 ### 🎉 Initial Release
