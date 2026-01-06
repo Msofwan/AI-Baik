@@ -1,17 +1,18 @@
 # AI Baik
 
-**AI-Powered Image Description for Visually Impaired Users**
+**AI-Powered Image & Video Description for Visually Impaired Users**
 
-AI Baik is a free, open accessibility app that uses Google's Gemini AI to provide detailed, accurate descriptions of images and surroundings. Designed specifically for blind and visually impaired users with full TalkBack support.
+AI Baik is a free, open accessibility app that uses Google's Gemini AI to provide detailed, accurate descriptions of images, videos, and surroundings. Designed specifically for blind and visually impaired users with full TalkBack support.
 
 ## Features
 
 - **📷 Camera Capture** - Take photos and get instant AI-powered descriptions
-- **💬 Follow-up Chat** - Ask questions about the described image
+- **🎬 Video Description** - Record videos or paste YouTube URLs for AI descriptions
+- **💬 Follow-up Chat** - Ask questions about the described content
 - **🌐 Bilingual** - Full support for English and Bahasa Indonesia
 - **♿ TalkBack Optimized** - Every element is accessible via screen reader
-- **🔒 Privacy First** - Your images are processed via API, never stored
-- **📱 Share Intent** - Describe images shared from other apps
+- **🔒 Privacy First** - Your content is processed via API, never stored
+- **📱 Share Intent** - Describe images and videos shared from other apps
 
 ## Download
 
