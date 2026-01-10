@@ -2,6 +2,15 @@
 
 All notable changes to AI Baik will be documented in this file.
 
+## [2.0.1] - 2026-01-10
+
+### 🔧 Improvements
+
+- **Smoother AI Responses** - Refined prompts to produce more natural, flowing responses without markdown formatting
+- **Video Context in Follow-up Chat** - AI can now re-examine the actual video when answering follow-up questions, instead of relying only on the initial description
+
+---
+
 ## [2.0.0] - 2026-01-06
 
 ### 🎬 Major Release: Video Description
